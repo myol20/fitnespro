@@ -1,2 +1,0 @@
-# fitnespro
-gym platform uygulaması
